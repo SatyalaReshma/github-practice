@@ -1,0 +1,6 @@
+#sum of the numbers program in python
+number=int(input("enter a range"))
+sum=0
+for i in range(0,number):
+    sum+=i
+print("sum:", sum)
